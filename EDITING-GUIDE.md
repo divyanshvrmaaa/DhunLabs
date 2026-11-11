@@ -24,6 +24,7 @@ You have two options for every change below:
 | YouTube videos: /learn, each video's page, the home "Learn" section | `src/content/videos.ts` |
 | Video transcripts (optional) | `src/content/transcripts/` (see the README inside) |
 | Services pages (/services, /services/meta-ads, /services/spotify-playlisting, /services/youtube-promotion) | `src/content/services.ts` (plus `pillars.ts`, `plans.ts`) |
+| AI Visual Creatives page (/services/ai-visual-creatives): text, numbers, photo checklist, FAQ, optional sample video | `src/content/aiCreatives.ts` (numbers marked `placeholder: true` are made up and block publishing until replaced) |
 | The written guide under each tool (how to use, FAQ…) | `src/content/guides/` (one file per tool) |
 | "My Story" text, chips, photo | `src/content/founder.ts` |
 | Plan names and what each plan includes | `src/content/plans.ts` |

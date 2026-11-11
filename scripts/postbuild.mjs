@@ -6,6 +6,9 @@
 // 2. Writes shell.html (no pre-rendered content) for unknown URLs → 404 page.
 // 3. Writes sitemap.xml (every page, with the build date as lastmod).
 // 4. Lists any "[TODO" markers left in the pages, so nothing ships by accident.
+// 5. STOPS the build if a page still shows a made-up draft number
+//    (data-placeholder, e.g. src/content/aiCreatives.ts). Set ALLOW_PLACEHOLDERS=1
+//    to build anyway for a local check.
 import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -49,6 +52,7 @@ function renderMeta(page, { structuredData = true } = {}) {
 }
 
 const todos = [];
+const drafts = [];
 for (const page of pages) {
   let html = renderMeta(page);
   if (!NO_PRERENDER.has(page.path)) {
@@ -57,6 +61,8 @@ for (const page of pages) {
   }
   const found = html.match(/\[TODO[^\]]*\]/g);
   if (found) todos.push(`${page.path}: ${[...new Set(found)].join(" · ")}`);
+  const draftNums = html.match(/data-placeholder="true"/g);
+  if (draftNums) drafts.push(`${page.path}: ${draftNums.length} made-up number(s)`);
   // "/" → index.html, "/tools/cost-per-stream" → tools/cost-per-stream.html (Vercel cleanUrls serves it at /tools/cost-per-stream)
   const file = page.path === "/" ? path.join(dist, "index.html") : path.join(dist, `${page.path}.html`);
   await mkdir(path.dirname(file), { recursive: true });
@@ -85,3 +91,11 @@ console.log(`postbuild: ${pages.length} pages (${pages.length - NO_PRERENDER.siz
 const toReview = videos.filter((v) => v.summaryNeedsReview).map((v) => v.title);
 if (toReview.length) console.log(`postbuild: ${toReview.length} video summaries still to review (not shown on the site):\n  ${toReview.join("\n  ")}`);
 if (todos.length) console.log(`postbuild: ${todos.length} page(s) still have TODO markers:\n  ${todos.join("\n  ")}`);
+if (drafts.length) {
+  const msg = `postbuild: ${drafts.length} page(s) still show made-up draft numbers:\n  ${drafts.join("\n  ")}`;
+  if (process.env.ALLOW_PLACEHOLDERS === "1") console.log(`${msg}\n  (ALLOW_PLACEHOLDERS=1: built anyway. Do not deploy this build.)`);
+  else {
+    console.error(`${msg}\n  Replace them with real data (and delete their "placeholder: true" lines) before publishing.`);
+    process.exit(1);
+  }
+}

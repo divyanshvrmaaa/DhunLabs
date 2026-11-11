@@ -17,6 +17,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
       { label: "Meta Ads", href: "/services/meta-ads" },
       { label: "Spotify Playlisting", href: "/services/spotify-playlisting" },
       { label: "YouTube Promotion", href: "/services/youtube-promotion" },
+      { label: "AI Visual Creatives", href: "/services/ai-visual-creatives" },
       { label: "Our playlists", href: "/playlists" },
       { label: "Submit your track", href: "/submit-track" },
     ],

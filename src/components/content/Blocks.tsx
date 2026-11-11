@@ -26,8 +26,8 @@ export function Prose({ children, className = "" }: { children: ReactNode; class
   return <div className={`max-w-3xl space-y-4 text-[1.0625rem] leading-relaxed text-ink/85 ${className}`}>{children}</div>;
 }
 
-export function Bullets({ items, tone = "accent" }: { items: ReactNode[]; tone?: "accent" | "meta" | "gold" }) {
-  const dot = tone === "meta" ? "bg-meta" : tone === "gold" ? "bg-gold" : "bg-accent";
+export function Bullets({ items, tone = "accent" }: { items: ReactNode[]; tone?: "accent" | "meta" | "gold" | "ai" }) {
+  const dot = tone === "meta" ? "bg-meta" : tone === "gold" ? "bg-gold" : tone === "ai" ? "bg-ai" : "bg-accent";
   return (
     <ul className="max-w-3xl space-y-3">
       {items.map((it, i) => (
@@ -40,8 +40,8 @@ export function Bullets({ items, tone = "accent" }: { items: ReactNode[]; tone?:
   );
 }
 
-export function Steps({ steps, tone = "accent" }: { steps: { title: string; body: ReactNode }[]; tone?: "accent" | "meta" }) {
-  const text = tone === "meta" ? "text-meta" : "text-accent";
+export function Steps({ steps, tone = "accent" }: { steps: { title: string; body: ReactNode }[]; tone?: "accent" | "meta" | "ai" }) {
+  const text = tone === "meta" ? "text-meta" : tone === "ai" ? "text-ai" : "text-accent";
   return (
     <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {steps.map((s, i) => (

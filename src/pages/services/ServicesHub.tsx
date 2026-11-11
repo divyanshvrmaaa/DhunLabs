@@ -72,6 +72,17 @@ export default function ServicesHub() {
         </div>
       </Section>
 
+      <Section id="ai-creatives" eyebrow="New add-on" title={servicesHub.aiCreatives.title}>
+        <div className="max-w-3xl space-y-4 text-[1.0625rem] leading-relaxed text-ink/85">
+          <p>{servicesHub.aiCreatives.body}</p>
+          <p>
+            <SmartLink href="/services/ai-visual-creatives" className="underline decoration-line-strong underline-offset-4 hover:text-ink hover:decoration-accent">
+              How AI visual creatives work
+            </SmartLink>
+          </p>
+        </div>
+      </Section>
+
       <Section id="how-it-works" eyebrow={howItWorks.eyebrow} title={howItWorks.title}>
         <Steps steps={howItWorks.steps} />
       </Section>

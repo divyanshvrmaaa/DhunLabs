@@ -175,6 +175,13 @@ const staticPages: PageSeo[] = [
       "Google Ads video campaigns for your music video or lyric video, with the cost per view tracked from day one. See our YouTube receipts and what to prepare.",
     crumbs: [crumbs.services, { name: "YouTube Promotion", path: "/services/youtube-promotion" }],
   },
+  {
+    path: "/services/ai-visual-creatives",
+    title: "AI Visual Creatives for Music Promotion | DhunLabs",
+    description:
+      "No music video? Send 4 to 6 photos and we make AI ad visuals of you, built for your song's genre and vibe, as an add-on to your Meta ad campaign.",
+    crumbs: [crumbs.services, { name: "AI Visual Creatives", path: "/services/ai-visual-creatives" }],
+  },
 ];
 
 /** Adds the optional ending only if the description stays within 155 characters. */

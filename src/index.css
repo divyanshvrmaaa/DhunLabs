@@ -59,6 +59,9 @@
   --color-meta: #4c8dff;
   --color-meta-glow: rgba(76, 141, 255, 0.2);
   --color-gold: #f5c842;
+  /* AI visual creatives add-on (violet) */
+  --color-ai: #b69cff;
+  --color-ai-glow: rgba(182, 156, 255, 0.2);
   --color-success: #22d386;
 
   --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
@@ -296,3 +299,34 @@ input[type="number"] {
     scroll-behavior: auto !important;
   }
 }
+
+/* ─── AI visual creatives demo (/services/ai-visual-creatives) ─────────── */
+@keyframes ai-slot {
+  0%, 70%, 100% { border-color: var(--color-line-strong); color: var(--color-muted); background-color: rgba(255, 255, 255, 0.02); }
+  10%, 40% { border-color: var(--color-ai); color: var(--color-ink); background-color: rgba(182, 156, 255, 0.08); }
+}
+.ai-slot { animation: ai-slot 4.2s var(--ease-brand) infinite; }
+.ai-beam {
+  background: linear-gradient(90deg, transparent, var(--color-ai), transparent);
+  background-size: 200% 100%;
+  animation: ai-beam 1.6s linear infinite;
+}
+@media (max-width: 1023px) {
+  .ai-beam { background: linear-gradient(180deg, transparent, var(--color-ai), transparent); background-size: 100% 200%; }
+}
+@keyframes ai-beam { from { background-position: 100% 100%; } to { background-position: -100% -100%; } }
+.ai-scan {
+  top: -6rem;
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  animation: ai-scan 3.6s var(--ease-brand) infinite;
+}
+@keyframes ai-scan { 0% { transform: translateY(0); } 60%, 100% { transform: translateY(42rem); } }
+.ai-bar { transform-origin: bottom; animation: ai-bar 0.9s ease-in-out infinite alternate; }
+@keyframes ai-bar { from { transform: scaleY(0.35); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .ai-slot, .ai-beam, .ai-scan, .ai-bar { animation: none; }
+  .ai-scan { display: none; }
+}
+
+/* Draft numbers: outlined while running locally so they're easy to spot. */
+.is-dev [data-placeholder] { outline: 1.5px dashed #ff9f43; outline-offset: 3px; border-radius: 4px; }

@@ -65,6 +65,13 @@ export default function MetaAds() {
       <Section id="prepare" eyebrow="Before we start" title="What to prepare">
         <Bullets items={metaAdsPage.prepare} tone="meta" />
         <p className="mt-6 max-w-3xl text-[1.0625rem] leading-relaxed text-ink/85">
+          No clips or music video yet?{" "}
+          <SmartLink href="/services/ai-visual-creatives" className="underline decoration-line-strong underline-offset-4 hover:text-ink hover:decoration-accent">
+            We can make AI visual creatives of you from 4 to 6 photos
+          </SmartLink>
+          .
+        </p>
+        <p className="mt-4 max-w-3xl text-[1.0625rem] leading-relaxed text-ink/85">
           Not sure which parts of your song to cut?{" "}
           <SmartLink href="/tools/hook-finder" className="underline decoration-line-strong underline-offset-4 hover:text-ink hover:decoration-accent">
             The free Hook Finder suggests your strongest 15 or 30 seconds

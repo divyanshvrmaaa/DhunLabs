@@ -8,6 +8,10 @@ export const servicesHub = {
     title: "YouTube video campaigns",
     body: "Want YouTube views as well? We run Google Ads video campaigns for music videos as a separate campaign. Our own campaigns averaged the cost per view shown in Receipt C.",
   },
+  aiCreatives: {
+    title: "AI visual creatives",
+    body: "No music video to promote? Send us 4 to 6 photos and we make AI ad visuals of you, built around your song's genre and vibe, as an add-on to your Meta campaign.",
+  },
   never: [
     "No bots, fake streams or botted playlists. Ever.",
     "No guaranteed streams or guaranteed playlist placement. We give honest estimates instead.",
