@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { onboardingForm, trackForm } from "../content/forms";
+import { AI_CREATIVES_OPTION, onboardingForm, trackForm } from "../content/forms";
 import { buildBody, OTHER_VALUE, readableDate, validate } from "./googleForm";
 
 describe("on-site forms → Google Forms", () => {
@@ -25,6 +25,12 @@ describe("on-site forms → Google Forms", () => {
     expect(body.get("entry.1954241961.other_option_response")).toBe("Punjabi");
     expect(body.get("entry.1656914450")).toBe("₹5,000 to ₹15,000");
     expect(body.has("entry.799728154")).toBe(false); // empty optional answer is left out
+    expect(body.has("entry.366639171")).toBe(false); // AI creatives box left unticked
+  });
+
+  it("sends the AI visual creatives box when it's ticked", () => {
+    const body = buildBody(onboardingForm, { aiCreatives: [AI_CREATIVES_OPTION] }, {});
+    expect(body.get("entry.366639171")).toBe("Yes, I want AI visual creatives for my ads");
   });
 
   it("every multiple-choice answer matches a Google option exactly", () => {

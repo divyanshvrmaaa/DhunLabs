@@ -116,7 +116,7 @@ export const onboardingForm: SiteFormDef = {
     {
       // Added 13 Nov 2026 for /services/ai-visual-creatives. The option text must match the Google Form exactly.
       name: "aiCreatives",
-      entry: "entry.AI_PENDING",
+      entry: "entry.366639171",
       label: "Do you also want AI visual creatives for your ads?",
       hint: "No music video? We make ad visuals of you from 4 to 6 photos, as an add-on to your Meta campaign.",
       type: "checkboxes",
