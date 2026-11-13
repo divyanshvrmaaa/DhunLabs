@@ -13,6 +13,8 @@ interface Props {
   href?: string;
   /** Goes to one of the on-site forms (/contact or /submit-track) and records the click. */
   form?: FormKind;
+  /** Extra query added to the form link, e.g. "ai=1" ticks the AI visual creatives box. */
+  formQuery?: string;
   /** Where on the site this button sits (for analytics). */
   location?: string;
   onClick?: () => void;
@@ -44,6 +46,7 @@ export function Button({
   children,
   href,
   form,
+  formQuery,
   location = "unknown",
   onClick,
   variant = "primary",
@@ -74,7 +77,7 @@ export function Button({
     y.set(0);
   };
 
-  const target = form ? (form === "onboarding" ? "/contact" : "/submit-track") : href;
+  const target = form ? `${form === "onboarding" ? "/contact" : "/submit-track"}${formQuery ? `?${formQuery}` : ""}` : href;
   const handleClick = () => {
     if (form) trackFormClick(form, location);
     onClick?.();

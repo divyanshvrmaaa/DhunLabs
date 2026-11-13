@@ -109,6 +109,7 @@ export default function MetaAds() {
           { href: "/learn/meta-ads-for-music-promotion-guide", label: "Watch the full Meta ads guide", note: "Our step-by-step setup, in Hindi." },
           { href: "/planner", label: "Music Promotion Budget Planner", note: "See what your budget could do." },
           { href: "/services/spotify-playlisting", label: "Spotify playlist promotion", note: "The other half of a combined campaign." },
+          { href: "/services/ai-visual-creatives", label: "AI visual creatives", note: "No music video? Ad visuals of you from 4 to 6 photos." },
         ]}
       />
     </>

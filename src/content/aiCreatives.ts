@@ -2,13 +2,10 @@
 // An add-on to our Meta ad campaigns: we build an AI version of the artist from
 // 4 to 6 photos and generate ad visuals that match the song's genre and vibe.
 //
-// ⚠ DRAFT NUMBERS. Every number marked `placeholder: true` below is made up for
-// the draft. The site will NOT build for production while any placeholder is
-// left (the build stops with a list). To go live:
-//   1. replace each placeholder value with the real number from Ads Manager,
-//   2. delete its `placeholder: true` line,
-//   3. update `numbersAsOf`.
-// Never show prices on this page.
+// The numbers are real, from Gursheel's "Emotions" campaign (Meta Ads Manager
+// and Spotify for Artists). If you ever add a draft number, mark it
+// `placeholder: true`: the site will then refuse to build for production until
+// it is replaced. Never show prices on this page.
 
 export interface AiStat {
   value: string;
@@ -46,34 +43,50 @@ export const aiCreativesPage = {
     { name: "Romantic", words: ["Rain", "Window light", "Slow motion"], from: "#9cc4ff", via: "#4c5bd4", to: "#0b1024" },
   ],
 
-  numbersTitle: "AI creatives held their own against a produced music video",
+  /** The real campaign shown on the page. All numbers come from Gursheel's own dashboards. */
+  caseStudy: {
+    artist: "Gursheel",
+    song: "Emotions",
+    genre: "Punjabi",
+    /** YouTube breakdown of the campaign (public since 13 Nov 2026). */
+    youtubeId: "caFD49FGLR4",
+    youtubeTitle: "No Music Video? We Ran Meta Ads With 100% AI Creatives (Real Results)",
+    /** Vertical reels from the campaign, in public/videos/. Shown with Gursheel's agreement. */
+    reels: [
+      { src: "/videos/gursheel-emotions-ai-1.mp4", poster: "/videos/gursheel-emotions-ai-1.jpg", label: "Mountain mornings" },
+      { src: "/videos/gursheel-emotions-ai-2.mp4", poster: "/videos/gursheel-emotions-ai-2.jpg", label: "City lights at night" },
+    ],
+  },
+
+  numbersTitle: "A Punjabi single promoted with only AI visuals",
   numbersIntro:
-    "In our last Meta campaign we ran AI visual creatives next to a fully produced music video. The AI creatives brought listeners in at about the same cost per conversion, without a shoot, a crew or a location.",
+    "For \u201cEmotions\u201d by Gursheel there was no music video and no shoot. Every ad in the Meta campaign was an AI visual creative made from his photos. Here is what the campaign did.",
   /** Shown under the stats. Update when the numbers change. */
-  numbersAsOf: "Data as of Nov 2026",
+  numbersAsOf: "Gursheel's campaign, Oct to Nov 2026 (Meta Ads Manager and Spotify for Artists). The India figure is approximate",
   stats: [
-    { value: "₹5.4", label: "average cost per conversion on AI creatives", placeholder: true },
-    { value: "48%", label: "hook rate: viewers still watching after 3 seconds", placeholder: true },
-    { value: "3.2×", label: "more conversions per rupee than the artist's old creative", placeholder: true },
-    { value: "1.2M", label: "people reached across the campaign", placeholder: true },
-  ] satisfies AiStat[],
+    { value: "₹5–6", label: "cost per conversion for listeners in India" },
+    { value: "₹8.14", label: "average cost per conversion across the whole campaign" },
+    { value: "1,292", label: "conversions from the AI ads" },
+    { value: "165,129", label: "people reached" },
+  ] as AiStat[],
+  /** One line under the stats. */
+  spotifyNote: "On Spotify, the song picked up 441 saves from 3,053 listeners between 12 Oct and 8 Nov 2026.",
 
   /** The side-by-side comparison. Each side is one cell; placeholder cells block the build. */
   compare: {
-    title: "AI creative vs produced music video",
-    columns: ["AI visual creative", "Produced music video"],
+    title: "AI visual creatives vs a music video shoot",
+    columns: ["AI visual creative", "Music video shoot"],
     rows: [
       { label: "What you need", ai: { value: "4 to 6 photos" }, video: { value: "A shoot day, crew and locations" } },
-      { label: "Cost per conversion in our test", ai: { value: "₹5 to ₹6", placeholder: true }, video: { value: "₹5 to ₹6", placeholder: true } },
-      { label: "Versions to test", ai: { value: "Several, one per mood", placeholder: true }, video: { value: "Usually one edit" } },
-      { label: "Ready in", ai: { value: "Days", placeholder: true }, video: { value: "Weeks" } },
+      { label: "Versions to test", ai: { value: "Several, one per mood" }, video: { value: "Usually one edit" } },
+      { label: "Ready in", ai: { value: "Days" }, video: { value: "Weeks" } },
     ] as { label: string; ai: { value: string; placeholder?: boolean }; video: { value: string; placeholder?: boolean } }[],
   },
 
   flow: [
     { title: "Send 4 to 6 photos", body: "Clear pictures of your face and body. Phone photos are fine. The checklist below shows exactly which ones." },
     { title: "We build your AI likeness", body: "We train an AI version of you from those photos, so you can appear in scenes you never had to shoot." },
-    { title: "Visuals made for your song", body: "We listen to the track and design the visuals around its genre and vibe, opening on your hook. You approve every creative before it runs." },
+    { title: "Visuals made for your song", body: "We listen to the track and send you a storyboard built around its genre and vibe, opening on your hook. You approve every creative before it runs." },
     { title: "Run in your Meta campaign", body: "The creatives go straight into your Meta campaign, with conversion tracking on every step, so you see what each one did." },
   ],
 

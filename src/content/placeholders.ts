@@ -13,5 +13,6 @@ export const placeholders: Record<string, string> = {
   "thumb:PLg3sownK58": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoQAAkAA4BaJYgCdAEfcEvtuYUnAAD+eTaU+rp42vcLXHCsMpGYdEj3a0o8x13t15R8dywC+LbQusIc/rsFjt8xptGxGkiQ0fZZ1E/9gjpCEUSUy/HiPgfIdqNY9jFYUQKiAAAA",
   "thumb:VA5XiZy0GCw": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAkAA4BaJZACdADpLDxdICQAAP7useXmml2YEIxwGEFDkiZ5kLwdtNakAnkzDjgZKBg9jSVwmwGhlun+tNwGBiRzct+t2/Xwrvc8GR/FHSwA",
   "thumb:_buZHdVwI1E": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQAAkAA4BaJZgCdAYrn25r88MeAaVAAP7vjxZvNoOUQO5aTsseh0SBQ24iKfxA+LYpMK/sf9TomTO609GZyd4k/nu/X2c3BNzlYjK8Y6O9LtS9noQS+6GqV0Kre0IeyMI4KmeoAAA=",
+  "thumb:caFD49FGLR4": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAkAA4BaJaACdAYs3GLpdaQgAP7s4dKj5AUdmfI6Lvm/rjXp3DcZ3ADZwlXzuPflq1UvuAzBiFVKYNKx88UymldvOGBSqd7qN9woNl23iPLOJP4XXUMS06AAAA==",
   "thumb:g_uDuMbJLho": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAkAA4BaJYgCdAEO4/d3LAAA/DIP1akbBz8a52TyQwi8Dhpc7GjY5Mfj10TBs/eBPKXj0CrnOfmx5LXJeWTihcD1DcBHFtxwEjHLyrVoOCn+9oZJYAAA"
 };

@@ -44,6 +44,9 @@ export interface SiteFormDef {
   fields: FormField[];
 }
 
+/** The one option of the "AI visual creatives" question (Book a Strategy Audit form). */
+export const AI_CREATIVES_OPTION = "Yes, I want AI visual creatives for my ads";
+
 export const onboardingForm: SiteFormDef = {
   id: "onboarding",
   googleFormId: "1FAIpQLSdhQatzyTV_o4tMhrhBHvzvLW0lxgKjxCMp-kz_QYSvpBkJHw",
@@ -109,6 +112,16 @@ export const onboardingForm: SiteFormDef = {
       type: "radio",
       required: true,
       options: ["Building this as a serious commercial brand/career.", "Independent passion project."],
+    },
+    {
+      // Added 13 Nov 2026 for /services/ai-visual-creatives. The option text must match the Google Form exactly.
+      name: "aiCreatives",
+      entry: "entry.AI_PENDING",
+      label: "Do you also want AI visual creatives for your ads?",
+      hint: "No music video? We make ad visuals of you from 4 to 6 photos, as an add-on to your Meta campaign.",
+      type: "checkboxes",
+      required: false,
+      options: [AI_CREATIVES_OPTION],
     },
     { name: "notes", entry: "entry.799728154", label: "Anything else we should know?", type: "textarea", required: false },
   ],

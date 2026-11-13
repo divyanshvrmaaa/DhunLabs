@@ -62,6 +62,29 @@ export interface Video {
 
 export const videos: Video[] = [
   {
+    // Added 13 Nov 2026: Gursheel "Emotions" AI visual creatives case study. Shown on /services/ai-visual-creatives.
+    id: "caFD49FGLR4",
+    slug: "meta-ads-ai-visual-creatives",
+    noPage: true,
+    title: "No Music Video? We Ran Meta Ads With 100% AI Creatives (Real Results)",
+    published: "2026-11-13",
+    duration: "6:55",
+    hook: "Every ad for a Punjabi single was made with AI from a few photos. The real Spotify and Meta Ads numbers, and all 4 AI reels.",
+    summary: [
+      "For \u201cEmotions\u201d by Gursheel, every Meta ad creative was made with AI from a few of his photos: no shoot and no crew. The video walks through the real Spotify for Artists and Meta Ads Manager data from the campaign and shows all four AI reels.",
+    ],
+    takeaways: [
+      "1,292 conversions at ₹8.14 each across the whole campaign",
+      "Around ₹5 to ₹6 per conversion for listeners in India",
+      "441 saves from 3,053 Spotify listeners",
+      "AI visual creatives are now an add-on to DhunLabs Meta ad campaigns",
+    ],
+    related: [
+      { label: "AI visual creatives for music promotion", href: "/services/ai-visual-creatives" },
+      { label: "Meta ads for music promotion", href: "/services/meta-ads" },
+    ],
+  },
+  {
     // Added 26 Oct 2026 from the YouTube upload; summary written from the video's chapters and on-screen notes.
     id: "g_uDuMbJLho",
     slug: "spotify-growth-plan-independent-artists",

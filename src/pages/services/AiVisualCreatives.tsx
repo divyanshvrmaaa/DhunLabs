@@ -5,7 +5,11 @@ import { SmartLink } from "../../components/ui/SmartLink";
 import { Bullets, CtaPanel, Prose, RelatedLinks, Section, Steps } from "../../components/content/Blocks";
 import { AiDemo } from "../../components/ai/AiDemo";
 import { ShotIcon } from "../../components/ai/ShotIcon";
+import { ReelPlayer } from "../../components/ai/ReelPlayer";
+import { YouTubeLite } from "../../components/content/YouTubeLite";
 import { aiCreativesPage as p } from "../../content/aiCreatives";
+
+const cs = p.caseStudy;
 
 /** A value that may still be a made-up draft number (blocks the production build). */
 function V({ value, placeholder }: { value: string; placeholder?: boolean }) {
@@ -26,11 +30,11 @@ export default function AiVisualCreatives() {
     <div className={import.meta.env.DEV ? "is-dev" : undefined}>
       <PageHeader badge={p.badge} lines={p.h1Lines} kicker={p.kicker} sub={p.sub}>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Button form="onboarding" location="ai-creatives-hero" size="lg" arrow>
+          <Button form="onboarding" formQuery="ai=1" location="ai-creatives-hero" size="lg" arrow>
             Book a Strategy Audit
           </Button>
           <Button href="/services/ai-visual-creatives#numbers" variant="secondary" size="lg">
-            See the Numbers
+            See a Real Campaign
           </Button>
         </div>
       </PageHeader>
@@ -41,7 +45,7 @@ export default function AiVisualCreatives() {
         </Reveal>
       </div>
 
-      <Section id="numbers" eyebrow="Our numbers" title={p.numbersTitle}>
+      <Section id="numbers" eyebrow={`Real campaign · ${cs.artist}, \u201c${cs.song}\u201d`} title={p.numbersTitle}>
         <Prose>
           <p>{p.numbersIntro}</p>
         </Prose>
@@ -57,8 +61,26 @@ export default function AiVisualCreatives() {
             </Reveal>
           ))}
         </ul>
+        <p className="mt-4 text-sm text-muted">{p.spotifyNote}</p>
 
-        <Reveal className="mt-5">
+        <div className="mt-12 grid gap-10 lg:grid-cols-[minmax(0,26rem)_1fr] lg:items-start lg:gap-12">
+          <Reveal>
+            <h3 className="font-heading text-lg font-semibold tracking-tight md:text-xl">The AI ads we ran</h3>
+            <p className="mt-1 text-sm text-muted">Two of the four reels from {cs.artist}&rsquo;s campaign, made from his photos.</p>
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4">
+              {cs.reels.map((r) => (
+                <ReelPlayer key={r.src} {...r} artist={cs.artist} />
+              ))}
+            </div>
+          </Reveal>
+          <Reveal delay={0.08}>
+            <h3 className="font-heading text-lg font-semibold tracking-tight md:text-xl">Watch the full breakdown</h3>
+            <p className="mt-1 text-sm text-muted">The real Spotify and Meta Ads dashboards from the campaign, and all four reels. In Hindi.</p>
+            <YouTubeLite id={cs.youtubeId} title={cs.youtubeTitle} className="mt-5" />
+          </Reveal>
+        </div>
+
+        <Reveal className="mt-12">
           <div className="card overflow-hidden">
             <h3 className="border-b border-line px-6 py-5 font-heading text-lg font-semibold tracking-tight md:px-8 md:text-xl">{p.compare.title}</h3>
             <div role="table" aria-label={p.compare.title} className="text-[0.95rem]">
@@ -150,7 +172,7 @@ export default function AiVisualCreatives() {
       </Section>
 
       <CtaPanel title="No music video? Let's make your ad." body="Book a short strategy audit. Tell us about your song, and we'll plan the visuals and the Meta campaign together.">
-        <Button form="onboarding" location="ai-creatives-bottom" size="lg" arrow>
+        <Button form="onboarding" formQuery="ai=1" location="ai-creatives-bottom" size="lg" arrow>
           Book a Strategy Audit
         </Button>
         <Button href="/tools/hook-finder" variant="secondary" size="lg">
