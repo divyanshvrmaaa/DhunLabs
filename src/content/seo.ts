@@ -103,6 +103,26 @@ const staticPages: PageSeo[] = [
   },
 
   {
+    path: "/tools/promo-studio",
+    title: "Free Reel, Lyric Video & Spotify Canvas Maker | DhunLabs",
+    description:
+      "Turn your song into a beat-synced reel with free B-roll, a lyric reel, a Spotify Canvas, a YouTube visualizer or release posts. Free, in your browser.",
+    ogImage: "/og/promo-studio.jpg",
+    crumbs: [crumbs.tools, { name: "Promo Studio", path: "/tools/promo-studio" }],
+    app: "Promo Studio",
+  },
+
+  {
+    path: "/tools/smart-link",
+    title: "Free Smart Link for Musicians (Spotify to All) | DhunLabs",
+    description:
+      "Paste your Spotify link and get one page with Apple Music, YouTube, JioSaavn, Amazon Music and Deezer. Free smart link for your bio, no sign-up.",
+    ogImage: "/og/smart-link.jpg",
+    crumbs: [crumbs.tools, { name: "Smart Link", path: "/tools/smart-link" }],
+    app: "Smart Link",
+  },
+
+  {
     path: "/tools/youtube-views-estimator",
     title: "YouTube Promotion Cost Estimator (Free) | DhunLabs",
     description:

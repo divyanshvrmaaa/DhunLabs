@@ -18,6 +18,9 @@ const CostPerStream = lazy(() => import("./pages/tools/CostPerStream"));
 const RevenueCalculator = lazy(() => import("./pages/tools/RevenueCalculator"));
 const HookFinder = lazy(() => import("./pages/tools/HookFinder"));
 const YouTubeEstimator = lazy(() => import("./pages/tools/YouTubeEstimator"));
+const PromoStudio = lazy(() => import("./pages/tools/PromoStudio"));
+const SmartLinkTool = lazy(() => import("./pages/tools/SmartLinkTool"));
+const SmartLinkPage = lazy(() => import("./pages/SmartLinkPage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const PlaylistPage = lazy(() => import("./pages/playlists/PlaylistPage"));
 const WorkIndex = lazy(() => import("./pages/work/WorkIndex"));
@@ -118,8 +121,13 @@ export function AppRoutes() {
             <Route path="tools/revenue-calculator" element={<RevenueCalculator />} />
             <Route path="tools/hook-finder" element={<HookFinder />} />
             <Route path="tools/youtube-views-estimator" element={<YouTubeEstimator />} />
+            <Route path="tools/promo-studio" element={<PromoStudio />} />
+            <Route path="tools/smart-link" element={<SmartLinkTool />} />
             <Route path="*" element={<NotFound />} />
           </Route>
+          {/* Smart link pages: full screen, no site menu */}
+          <Route path="l/album/:id" element={<Suspense fallback={null}><SmartLinkPage album /></Suspense>} />
+          <Route path="l/:id" element={<Suspense fallback={null}><SmartLinkPage /></Suspense>} />
         </Routes>
     </MotionConfig>
   );

@@ -8,6 +8,9 @@ const icons: Record<string, string> = {
   "/tools/revenue-calculator": "M3 17l5-5 4 4 8-8M15 8h5v5",
   "/tools/hook-finder": "M3 12h2m3-5v10m4-13v16m4-11v6m4-3h1",
   "/tools/youtube-views-estimator": "M4 6h16v12H4zM10 9.5l4.5 2.5-4.5 2.5z",
+  "/tools/promo-studio": "M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 6v6l5-3z",
+  "/tools/smart-link": "M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1",
+  "/tools/vocal-remover": "M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3ZM5 11a7 7 0 0 0 14 0M12 18v3M4 4l16 16",
 };
 
 /**

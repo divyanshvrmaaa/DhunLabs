@@ -34,6 +34,24 @@ export const toolsHub = {
       isNew: true,
     },
     {
+      href: "/tools/promo-studio",
+      title: "Promo Studio",
+      benefit: "Song + cover → reel with free B-roll, lyric reel, Spotify Canvas, YouTube visualizer and release posts.",
+      description:
+        "Make a beat-synced reel with free B-roll, a lyric reel, a Spotify Canvas loop, a full-song YouTube visualizer or release posts from one song and its cover art. Everything is made in your browser and downloads as MP4 or PNG.",
+      tag: "Song → videos",
+      isNew: true,
+    },
+    {
+      href: "/tools/smart-link",
+      title: "Smart Link",
+      benefit: "Paste your Spotify link. Get one page with every streaming app.",
+      description:
+        "Paste a Spotify song or album link and we find it on Apple Music, YouTube, YouTube Music, JioSaavn, Amazon Music and Deezer. You get one free page for your bio, and can fix or hide any link.",
+      tag: "Spotify → all apps",
+      isNew: true,
+    },
+    {
       href: "/planner",
       title: "Campaign Planner",
       benefit: "Enter a budget. Get an honest plan and a stream estimate.",
