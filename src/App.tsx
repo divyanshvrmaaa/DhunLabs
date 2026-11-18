@@ -20,6 +20,7 @@ const HookFinder = lazy(() => import("./pages/tools/HookFinder"));
 const YouTubeEstimator = lazy(() => import("./pages/tools/YouTubeEstimator"));
 const PromoStudio = lazy(() => import("./pages/tools/PromoStudio"));
 const SmartLinkTool = lazy(() => import("./pages/tools/SmartLinkTool"));
+const VocalRemover = lazy(() => import("./pages/tools/VocalRemover"));
 const SmartLinkPage = lazy(() => import("./pages/SmartLinkPage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const PlaylistPage = lazy(() => import("./pages/playlists/PlaylistPage"));
@@ -123,6 +124,7 @@ export function AppRoutes() {
             <Route path="tools/youtube-views-estimator" element={<YouTubeEstimator />} />
             <Route path="tools/promo-studio" element={<PromoStudio />} />
             <Route path="tools/smart-link" element={<SmartLinkTool />} />
+            <Route path="tools/vocal-remover" element={<VocalRemover />} />
             <Route path="*" element={<NotFound />} />
           </Route>
           {/* Smart link pages: full screen, no site menu */}

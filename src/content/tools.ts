@@ -17,12 +17,13 @@ export interface ToolCard {
 export const toolsHub = {
   badge: "FREE TOOLS",
   titleLines: ["Free music marketing tools", "for independent artists."],
-  sub: "Plan a campaign, see the budget a stream goal takes, find out what your streams earn and sanity-check past ad results. Everything runs in your browser, with no sign-up and nothing stored.",
+  sub: "Make reels, lyric videos and a Spotify Canvas, share one link for every streaming app, split vocals, plan a campaign and see what your streams earn. Free, with no sign-up, and your songs never leave your device.",
   intro: [
-    "We built these tools for the questions artists ask us every week: which part of my song should the ad use, how much should I spend, what will it get me, what do streams actually pay, and did that last campaign work? Each tool gives you an honest estimate based on our own campaign data and real royalty statements, not on what a sales page wants you to believe.",
-    "The Hook Finder listens to your song in your browser and suggests the best clips for ads. The planner and the estimator use the same model, one starting from your budget and one from your goal. The revenue calculator shows what reaches your pocket after distributors and splits, for Indian and global listeners. The cost-per-stream checker tells you whether a past campaign paid a fair price. Every result can be shared as a link or an image.",
-    "All of them are free, need no sign-up and work on your phone. Nothing you type leaves your browser.",
+    "We built these tools for the questions artists ask us every week: which part of my song should the ad use, how do I make promo content without an editor, how much should I spend, what will it get me, and what do streams actually pay? Each tool gives you an honest answer based on our own campaign data and real royalty statements, not on what a sales page wants you to believe.",
+    "The Hook Finder finds the best clips of your song for ads. The Promo Studio turns your song and cover art into a beat-synced reel with free B-roll, a lyric reel, a Spotify Canvas, a YouTube visualizer or release posts. The Smart Link gives you one page with every streaming app from a single Spotify link, and the Vocal Remover splits any song into an instrumental and an acapella. The planner and the estimator use the same model, one starting from your budget and one from your goal. The revenue calculator shows what reaches your pocket, and the cost-per-stream checker tells you whether a past campaign paid a fair price.",
+    "All of them are free, need no sign-up and work on your phone. Your songs, cover art and clips are processed inside your browser and never uploaded.",
   ],
+
   cards: [
     {
       href: "/tools/hook-finder",
@@ -49,6 +50,15 @@ export const toolsHub = {
       description:
         "Paste a Spotify song or album link and we find it on Apple Music, YouTube, YouTube Music, JioSaavn, Amazon Music and Deezer. You get one free page for your bio, and can fix or hide any link.",
       tag: "Spotify → all apps",
+      isNew: true,
+    },
+    {
+      href: "/tools/vocal-remover",
+      title: "Vocal Remover",
+      benefit: "Split any song into a clean instrumental and acapella with AI.",
+      description:
+        "Split a song into vocals and instrumental with HT-Demucs, a studio-grade open-source AI model that runs in your browser. Download both as WAV for karaoke, covers, remixes or practice.",
+      tag: "Song → stems",
       isNew: true,
     },
     {
@@ -98,5 +108,5 @@ export const toolsHub = {
 /** Home page strip: the hub cards in this order. */
 export const homeToolsStrip = {
   title: "Free tools for independent artists",
-  hrefs: ["/tools/hook-finder", "/planner", "/estimator", "/tools/revenue-calculator", "/tools/cost-per-stream"],
+  hrefs: ["/tools/hook-finder", "/tools/promo-studio", "/tools/smart-link", "/planner", "/tools/revenue-calculator"],
 };

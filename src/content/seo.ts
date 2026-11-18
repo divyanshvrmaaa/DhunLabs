@@ -52,7 +52,7 @@ const staticPages: PageSeo[] = [
     path: "/tools",
     title: "Free Music Marketing Tools for Artists | DhunLabs",
     description:
-      "Free tools for independent artists in India: Hook Finder, budget planner, Spotify cost estimator, royalty calculator and cost-per-stream checker.",
+      "Free tools for independent artists: Hook Finder, reel and Spotify Canvas maker, smart link, AI vocal remover, budget planner and royalty calculator.",
     crumbs: [crumbs.tools],
   },
   {
@@ -120,6 +120,16 @@ const staticPages: PageSeo[] = [
     ogImage: "/og/smart-link.jpg",
     crumbs: [crumbs.tools, { name: "Smart Link", path: "/tools/smart-link" }],
     app: "Smart Link",
+  },
+
+  {
+    path: "/tools/vocal-remover",
+    title: "Free AI Vocal Remover: Acapella & Instrumental | DhunLabs",
+    description:
+      "Split any song into vocals and instrumental with a studio-grade AI model that runs in your browser. Free, no sign-up, nothing uploaded.",
+    ogImage: "/og/vocal-remover.jpg",
+    crumbs: [crumbs.tools, { name: "Vocal Remover", path: "/tools/vocal-remover" }],
+    app: "Vocal Remover",
   },
 
   {
