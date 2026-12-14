@@ -39,6 +39,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
       { label: `YouTube · ${site.youtubeHandle}`, href: site.youtube },
       { label: "Spotify", href: site.spotifyProfile },
       { label: "Email us", href: mailto },
+      { label: "WhatsApp", href: site.whatsappLink },
     ],
   },
 ];
@@ -56,6 +57,9 @@ export function Footer() {
           </p>
           <a href={mailto} className="mt-6 inline-block text-[0.95rem] text-ink underline decoration-line-strong underline-offset-4 hover:decoration-accent">
             {site.email}
+          </a>
+          <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="mt-2 block text-[0.95rem] text-ink underline decoration-line-strong underline-offset-4 hover:decoration-accent">
+            WhatsApp {site.whatsapp}
           </a>
         </div>
 

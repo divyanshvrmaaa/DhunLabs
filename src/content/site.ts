@@ -24,6 +24,9 @@ export const site = {
     "https://docs.google.com/forms/d/e/1FAIpQLSf_SDkszOoSZB9G-PbZzGq5Wb3P1XhkP2abWldbXpNlIUaAGA/viewform?embedded=true",
 
   email: "contactdhunlabs@gmail.com",
+  /** WhatsApp number as shown on the site, and the chat link (digits only, with country code). */
+  whatsapp: "+91 88266 62458",
+  whatsappLink: "https://wa.me/918826662458",
   instagram: "https://instagram.com/dhunlabs",
   instagramHandle: "@dhunlabs",
   youtube: "https://www.youtube.com/@DhunLabsNetwork",

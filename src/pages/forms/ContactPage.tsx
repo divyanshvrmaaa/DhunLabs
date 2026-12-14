@@ -33,6 +33,10 @@ export default function ContactPage() {
             . Prefer email? Write to{" "}
             <SmartLink href={mailto} className="underline decoration-line-strong underline-offset-4 hover:text-ink">
               {site.email}
+            </SmartLink>{" "}
+            or WhatsApp us at{" "}
+            <SmartLink href={site.whatsappLink} className="underline decoration-line-strong underline-offset-4 hover:text-ink">
+              {site.whatsapp}
             </SmartLink>
             .
           </p>

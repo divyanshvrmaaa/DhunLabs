@@ -21,11 +21,11 @@ export const stats: Stat[] = [
     note: "Harman Sohi campaign · as of Oct 2026",
   },
   {
-    // 22,958 + 21,138 + 17,935 + 3,687 = 65,718 followers (read from Spotify 26 Oct 2026)
-    value: 65,
+    // 25,751 + 25,119 + 23,681 + 3,638 = 78,189 followers (read from Spotify 14 Dec 2026)
+    value: 78,
     suffix: "K+",
     label: "combined followers across our 4 Spotify playlists",
-    note: "22,958 + 21,138 + 17,935 + 3,687 · as of Oct 2026",
+    note: "25,751 + 25,119 + 23,681 + 3,638 · as of Dec 2026",
   },
   {
     value: 500,

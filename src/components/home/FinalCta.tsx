@@ -42,6 +42,11 @@ export function FinalCta() {
               </SmartLink>
             </li>
             <li>
+              <SmartLink href={site.whatsappLink} className="inline-flex min-h-11 items-center hover:text-ink">
+                WhatsApp {site.whatsapp}
+              </SmartLink>
+            </li>
+            <li>
               <SmartLink href={site.instagram} className="inline-flex min-h-11 items-center hover:text-ink">
                 Instagram {site.instagramHandle}
               </SmartLink>
