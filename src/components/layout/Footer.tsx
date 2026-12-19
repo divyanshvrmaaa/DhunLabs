@@ -30,6 +30,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
       { label: "FAQ", href: "/#faq" },
       { label: "About", href: "/#about" },
       { label: "Contact", href: "/contact" },
+      { label: "Support DhunLabs", href: "/support" },
     ],
   },
   {

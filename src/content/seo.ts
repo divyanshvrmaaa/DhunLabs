@@ -137,6 +137,15 @@ const staticPages: PageSeo[] = [
     crumbs: [{ name: "Submit Your Track", path: "/submit-track" }],
   },
 
+  // ── Support (tips from viewers) ──
+  {
+    path: "/support",
+    title: "Support DhunLabs: Send a Tip with UPI | DhunLabs",
+    description:
+      "Found a DhunLabs video or tool useful? Say thanks with a small UPI tip. It's voluntary, and every video, guide and tool stays free.",
+    crumbs: [{ name: "Support DhunLabs", path: "/support" }],
+  },
+
   // ── Work ──
   {
     path: "/work",

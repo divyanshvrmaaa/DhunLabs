@@ -31,6 +31,7 @@ const VideoPage = lazy(() => import("./pages/learn/VideoPage"));
 const SpotifyPlaylisting = lazy(() => import("./pages/services/SpotifyPlaylisting"));
 const YouTubePromotion = lazy(() => import("./pages/services/YouTubePromotion"));
 const AiVisualCreatives = lazy(() => import("./pages/services/AiVisualCreatives"));
+const Support = lazy(() => import("./pages/Support"));
 
 function useSmoothScroll() {
   useEffect(() => {
@@ -118,6 +119,7 @@ export function AppRoutes() {
             <Route path="tools/revenue-calculator" element={<RevenueCalculator />} />
             <Route path="tools/hook-finder" element={<HookFinder />} />
             <Route path="tools/youtube-views-estimator" element={<YouTubeEstimator />} />
+            <Route path="support" element={<Support />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

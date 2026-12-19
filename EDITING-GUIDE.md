@@ -32,6 +32,7 @@ You have two options for every change below:
 | Free tools text (tools hub cards, footer tool list, home tools section) | `src/content/tools.ts` |
 | Streaming Revenue Calculator rates (per platform, India/global), ₹–$ rate, distributor presets | `src/content/royalties.ts` |
 | FAQ questions and answers | `src/content/faq.ts` |
+| Support page (/support): tip link, text | `src/content/support.ts` |
 | Page titles, Google descriptions, share images, breadcrumbs (every page) | `src/content/seo.ts` |
 | Main menu | `nav` in `src/content/site.ts` |
 | Hook Finder scoring (how much energy / rhythm / repetition count) | `WEIGHTS` in `src/lib/hook/analysis.ts` |
@@ -95,6 +96,13 @@ Open `src/content/pricing.ts`. **Visitors never see these numbers.** They only s
 - `TYPICAL_CPS_LOW` / `TYPICAL_CPS_HIGH` / `SUSPICIOUS_CPS_BELOW`: used by the Cost-Per-Stream Checker.
 
 **After changing the model**, the automated tests (which check your section 11 table) will fail on purpose if the numbers move. Ask Claude to "update the pricing tests to the new model", or edit `src/lib/estimate.test.ts`. Run the tests with `npm test`.
+
+### Change the tip link (Support page)
+The **Support DhunLabs** page (dhunlabs.studio/support, linked in the footer) has a button that opens your tip page on Kulhad.
+1. Open `src/content/support.ts`.
+2. Change the link in `tipLink: "https://kulhad.co/dhunlabs",` (keep the quote marks).
+3. If the amounts on your Kulhad page change, update `tipNote` on the same page so the site matches.
+4. Never put your UPI ID, a QR code or a `upi://` link on the site. Put that only on the Kulhad page.
 
 ### Add or edit an FAQ
 Open `src/content/faq.ts`. Each question is a block with `q` (question) and `a` (answer). `links` adds optional buttons under the answer. Google also reads these automatically.
