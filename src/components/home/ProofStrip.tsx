@@ -57,7 +57,7 @@ export function ProofStrip({ showMarquee = true }: { showMarquee?: boolean }) {
             ].join(" ")}
           >
             <div className="flex items-start justify-between gap-2">
-              <p className={`num font-semibold leading-none ${stats.length === 5 ? "text-[clamp(2.4rem,6vw,3.6rem)]" : "text-[clamp(2.4rem,6vw,4.25rem)]"}`}>
+              <p className={`num font-semibold leading-none ${stats.length === 5 ? "text-[clamp(2.4rem,6vw,3.6rem)] lg:text-[clamp(2.2rem,3.6vw,3.6rem)]" : "text-[clamp(2.4rem,6vw,4.25rem)]"}`}>
                 {s.prefix && <span className="text-muted">{s.prefix}</span>}
                 <AnimatedNumber value={s.value} format={(n) => n.toFixed(s.decimals ?? 0)} countUpOnView />
                 <span className="text-accent">{s.suffix}</span>

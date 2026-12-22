@@ -1,5 +1,5 @@
 // ─── PROOF STRIP NUMBERS (home page, under the hero) ────────────────────────
-// All values as of Oct 2026. "value" is the number that counts up;
+// Each value's date is in its "note". "value" is the number that counts up;
 // "prefix"/"suffix" wrap it (e.g. "~" and "K").
 
 export interface Stat {
@@ -21,11 +21,11 @@ export const stats: Stat[] = [
     note: "Harman Sohi campaign · as of Oct 2026",
   },
   {
-    // 25,751 + 25,119 + 23,681 + 3,638 = 78,189 followers (read from Spotify 14 Dec 2026)
-    value: 78,
+    // 26,272 + 25,673 + 24,564 + 3,630 = 80,139 followers (read from Spotify 22 Dec 2026)
+    value: 80,
     suffix: "K+",
     label: "combined followers across our 4 Spotify playlists",
-    note: "25,751 + 25,119 + 23,681 + 3,638 · as of Dec 2026",
+    note: "26,272 + 25,673 + 24,564 + 3,630 · as of Dec 2026",
   },
   {
     value: 500,

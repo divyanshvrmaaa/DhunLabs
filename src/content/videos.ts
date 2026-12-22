@@ -16,7 +16,7 @@
 //   5. Thumbnail: save https://i.ytimg.com/vi/<id>/maxresdefault.jpg as
 //      assets-src/thumbs/<id>.jpg and run `npm run images`.
 //
-// Verified on YouTube (titles, upload dates, durations) on 13 Oct 2026.
+// Verified on YouTube (titles, upload dates, durations) on 13 Oct 2026; newer videos and titles on 22 Dec 2026.
 
 export const learnIntro = {
   eyebrow: "Learn",
@@ -62,6 +62,155 @@ export interface Video {
 
 export const videos: Video[] = [
   {
+    // Added 22 Dec 2026; summary written from the video's description and upload notes. The Canada side was a tiny test, so keep that caveat.
+    id: "Cq_Ycfr5fr4",
+    slug: "promote-punjabi-song-india-or-canada",
+    title: "India vs Canada | Where Should You Promote Your Punjabi Song? (Real Meta Ads Results)",
+    published: "2026-12-21",
+    duration: "5:13",
+    hook: "One Meta ads campaign, two countries: ₹6.92 per result in India, ₹45.25 in Canada. Where a Punjabi artist abroad should spend first.",
+    summary: [
+      "You live in Canada and you've just finished a Punjabi song. Should the ad budget go to Canada or to India? We ran one Meta ads campaign to both audiences and opened the dashboard: a result cost ₹6.92 in India and ₹45.25 in Canada, about 6.5 times more. The Canada side was a small test (263 people reached, against 3,07,674 in India), so treat its cost as an early sign and not a fixed rate.",
+      "The advice for Punjabi songs is to start with India, where far more people speak the language and each result costs less. A Canadian stream does pay more, but in this test not enough to cover the extra ad cost. The video also shows how to split a small test budget between the two countries, how to find your real audience in Spotify for Artists, and why English songs are a different case. A result here means a tracked visit to the song's link page, not a stream. The video is in Hindi.",
+    ],
+    summaryNeedsReview: true,
+    takeaways: [
+      "India cost ₹6.92 per result and Canada ₹45.25 in the same campaign",
+      "The Canada test was small, so use it as a direction and run your own test",
+      "For a Punjabi song on a limited budget, start with India",
+      "Test both countries with a small budget first, then compare the cost per result",
+      "Check Spotify for Artists to see where your listeners already are",
+      "English songs are a different case: an international audience can make sense",
+    ],
+    related: [
+      { label: "Meta ads for music promotion", href: "/services/meta-ads" },
+      { label: "76K streams for a Punjabi song with ₹10,000", href: "/learn/punjabi-song-76k-streams-10000-rupees" },
+      { label: "Music Promotion Budget Planner", href: "/planner" },
+    ],
+    seoTitle: "Promote a Punjabi Song in India or Canada? | DhunLabs",
+    seoDescription:
+      "Real Meta ads results for a Punjabi song: ₹6.92 per result in India, ₹45.25 in a small Canada test. Where to spend first. In Hindi, English summary.",
+  },
+  {
+    // Added 22 Dec 2026; numbers from the dashboards shown in the video (Google Ads, Meta Ads Manager, Spotify for Artists).
+    id: "TezkfTMFVoM",
+    slug: "youtube-ads-vs-meta-ads-for-music",
+    title: "We Ran YouTube Ads AND Meta Ads for One Song. Here's the Data",
+    published: "2026-12-19",
+    duration: "9:46",
+    hook: "YouTube views for 11 paise each, Meta results for ₹10.29 each. Why we still tell new artists to start with Meta.",
+    summary: [
+      "We ran both YouTube ads and Meta ads for ONE HOPE by Jashan Sandhu, then opened every dashboard. On YouTube, in-stream ads cost ₹0.11 per view and in-feed ads ₹0.21. The video reached 1,32,169 views, but only 391 likes and 62 comments. On Meta, 808 people opened the song's link page at ₹10.29 each, and Spotify for Artists shows 556 saves for the song in the same period (all saves, not only from the ads).",
+      "Cheap views and new fans are different things. Saves and repeat listens are what push a song in Spotify's algorithm, so on a small budget the video recommends putting the money into Meta ads. YouTube ads make sense when you have a proper music video that tells a story, or when strong YouTube numbers help your brand for live shows. The video ends with how to split a budget between the two. The video is in Hindi.",
+    ],
+    summaryNeedsReview: true,
+    takeaways: [
+      "In-stream YouTube ads cost ₹0.11 per view, in-feed ads ₹0.21",
+      "1,32,169 views brought 391 likes and 62 comments: views alone don't make fans",
+      "Meta ads cost ₹10.29 per person who opened the song's link page",
+      "Saves tell Spotify's algorithm to push a song further",
+      "YouTube ads fit a story-led music video, or building your brand for live shows",
+      "Just starting out on a small budget? Put it into Meta ads first",
+    ],
+    related: [
+      { label: "Jashan Sandhu case study", href: "/work/jashan-sandhu" },
+      { label: "YouTube promotion for music videos", href: "/services/youtube-promotion" },
+      { label: "YouTube Promotion Cost Estimator", href: "/tools/youtube-views-estimator" },
+    ],
+    seoTitle: "YouTube Ads vs Meta Ads for Music: Real Data | DhunLabs",
+    seoDescription:
+      "One song, both ad platforms: ₹0.11 per YouTube view against ₹10.29 per Meta result, and which one brought fans. Video in Hindi, summary in English.",
+  },
+  {
+    // Added 22 Dec 2026 from the video's auto-captions. The client in this video is private: never add a name or listener totals here.
+    id: "1-KnSF2jyto",
+    slug: "music-marketing-myths-artists-get-wrong",
+    title: "I Promote Music for a Living. Here’s What Artists Get Wrong",
+    published: "2026-12-16",
+    duration: "11:03",
+    hook: "7 music marketing myths artists still believe, from monthly listeners to cheap ads, seen as an artist, a curator and an agency.",
+    summary: [
+      "Seven things independent artists still believe about music marketing, and what to do instead. The first is treating monthly listeners as the number that matters. Many of those people only heard you inside a playlist. Monthly active listeners chose to play you, and super listeners play you again and again: one artist we work with more than doubled super listeners in a year while monthly active listeners stayed flat, and that is real growth.",
+      "The other myths: the cheapest ad result is the best one (it isn't if those people don't listen to your genre), traffic campaigns are fine for songs (they count clicks, not listeners), Spotify editorial is a pure lottery (pitch 3 to 4 weeks early), any playlist is a good playlist (the wrong genre confuses Spotify about your audience), a louder master sounds better on Spotify (it gets turned down anyway), and social media is optional (every post is a free lottery ticket, so post as often as you can). The video is in Hindi.",
+    ],
+    summaryNeedsReview: true,
+    takeaways: [
+      "Track monthly active listeners and super listeners, not just monthly listeners",
+      "A cheaper result from the wrong audience costs you fans in the long run",
+      "Use an engagement campaign for songs, never a traffic campaign",
+      "Pitch to Spotify editorial 3 to 4 weeks before release, not one week",
+      "Only pitch to playlists in your own genre",
+      "Every post is another chance to be found, so post as often as you can",
+    ],
+    related: [
+      { label: "Submit your track to our playlists", href: "/submit-track" },
+      { label: "Watch the full Meta ads guide", href: "/learn/meta-ads-for-music-promotion-guide" },
+      { label: "Meta ads for music promotion", href: "/services/meta-ads" },
+    ],
+    seoTitle: "7 Music Marketing Myths Artists Believe | DhunLabs",
+    seoDescription:
+      "Monthly listeners, cheap ads, random playlists: 7 music marketing myths independent artists believe and what to do instead. In Hindi, English summary.",
+  },
+  {
+    // Added 22 Dec 2026 from the video's description and auto-captions.
+    id: "2gpo4DkaAUg",
+    slug: "41346-rupees-spotify-playlist-54k-streams",
+    title: "I Spent ₹41,346 Growing a Spotify Playlist. Was It Worth It?",
+    published: "2026-12-14",
+    duration: "9:04",
+    hook: "₹41,346 of Meta ads on one sad indie playlist, and the 54,026 streams it sent to six of Divyansh's own songs.",
+    summary: [
+      "Divyansh spent ₹41,346 on Meta ads to grow one sad indie playlist, everything feels a little too much. Spotify for Artists shows what came back: 54,026 streams from 14,506 listeners across six of his own songs on that playlist. The playlist stood at about 23,600 saves when the video was filmed.",
+      "The video explains how to pick a name that carries an emotion, how to write a description people can find in Spotify search, and why the songs near the top get most of the streams. It also compares two ads: Divyansh talking to the camera cost around ₹1.10 per result, while an AI-made presenter cost ₹3 to ₹4. Meta's result here is a visit to the link page, not a stream or a save. The video is in Hindi.",
+    ],
+    summaryNeedsReview: true,
+    takeaways: [
+      "54,026 streams and 14,506 listeners for six songs, from one playlist",
+      "Name the playlist after a feeling, and put the genre and mood first in the description",
+      "Songs near the top of a playlist get most of the streams",
+      "A real face on camera cost about ₹1.10 per result; the AI presenter cost ₹3 to ₹4",
+      "On your own playlist you control the song order, which an editorial playlist never gives you",
+    ],
+    related: [
+      { label: "See the playlist: everything feels a little too much", href: "/playlists/everything-feels-a-little-too-much" },
+      { label: "Submit your track to our playlists", href: "/submit-track" },
+      { label: "Spotify playlist promotion", href: "/services/spotify-playlisting" },
+    ],
+    seoTitle: "₹41,346 on a Spotify Playlist: 54K Streams | DhunLabs",
+    seoDescription:
+      "₹41,346 of Meta ads on one sad indie playlist brought 54,026 streams to six songs. The setup, the ads and the numbers. In Hindi, English summary.",
+  },
+  {
+    // Added 22 Dec 2026 from the video's description and auto-captions. Save count is the one shown on screen in the video.
+    id: "ar4dhWJtGdI",
+    slug: "75000-rupees-spotify-playlist-growth",
+    title: "I Spent ₹75,000 Growing a Spotify Playlist. Was It Worth It?",
+    published: "2026-11-18",
+    duration: "19:49",
+    hook: "₹75,000 of Meta ads on our Punjabi playlist Ki Scene Aa?, every dashboard opened, and whether you should do the same.",
+    summary: [
+      "We spent about ₹75,000 on Meta ads to grow our Punjabi playlist Ki Scene Aa? to 23,841 saves at the time of filming, a little over ₹3 per save. In our earlier playlist experiment it was under ₹1: many more artists and curators now advertise playlists, so each save costs more.",
+      "The video opens Ads Manager, the link page analytics, the playlist's growth chart and Spotify for Artists. It shows how the playlist now appears in the Discovered On section of major Punjabi artists, which ads and audiences worked, how to spot a botted playlist from its growth chart, and a quick walkthrough of the full campaign setup. The verdict: worth it for an agency like ours, but think carefully if you're one artist with a limited budget. The video is in Hindi.",
+    ],
+    summaryNeedsReview: true,
+    takeaways: [
+      "About ₹75,000 for 23,841 saves: a little over ₹3 per save",
+      "Playlist growth costs more than three times what it did in our earlier experiment",
+      "Steady growth is a good sign; random spikes and jumps suggest bots",
+      "Open the playlist with well-known songs so new visitors know what it is",
+      "Set a cost-per-result goal so Meta doesn't buy expensive results",
+      "If funds are tight, start small or wait: playlist ads are expensive right now",
+    ],
+    related: [
+      { label: "See the playlist: Ki Scene Aa?", href: "/playlists/ki-scene-aa" },
+      { label: "Spotify playlist promotion", href: "/services/spotify-playlisting" },
+      { label: "Submit your track to our playlists", href: "/submit-track" },
+    ],
+    seoTitle: "₹75,000 on One Spotify Playlist: Results | DhunLabs",
+    seoDescription:
+      "What ₹75,000 of Meta ads did for our Punjabi playlist Ki Scene Aa?: cost per save, winning ads and the full setup. In Hindi, English summary.",
+  },
+  {
     // Added 13 Nov 2026: Gursheel "Emotions" AI visual creatives case study. Shown on /services/ai-visual-creatives.
     id: "caFD49FGLR4",
     slug: "meta-ads-ai-visual-creatives",
@@ -85,10 +234,39 @@ export const videos: Video[] = [
     ],
   },
   {
+    // Added 22 Dec 2026 from the video's description and auto-captions. Numbers as shown in the video (Nov 2026).
+    id: "EOrUXmr8irM",
+    slug: "punjabi-song-76k-streams-10000-rupees",
+    title: "How We Got 76K Streams for a Punjabi Song with Just ₹10,000",
+    published: "2026-11-11",
+    duration: "7:35",
+    hook: "Two weeks of Meta ads on about ₹10,000, then 76,000+ Spotify streams. How Spotify's algorithm took over for Kaaj's \u201cCan't Face Off\u201d.",
+    summary: [
+      "\u201cCan't Face Off\u201d by Kaaj and JAY D came out on 21 July. We ran Meta ads for about two weeks on a budget of around ₹10,000, then stopped. By the time of this video the song had passed 76,000 Spotify streams, with 1,341 saves, and was still getting 300 to 400 streams a day with no ad spend.",
+      "The ads sent only around 1,600 people to Spotify, at roughly ₹6.5 to ₹7 per result. Most of the streams came afterwards: Spotify Radio alone brought more than 23,000, and our own playlist Ki Scene Aa? more than 10,000. The video opens Spotify for Artists, Meta Ads Manager and the landing page data, and explains why Spotify kept pushing this song: people came back to it, and the earlier releases had already built an audience. The video is in Hindi.",
+    ],
+    summaryNeedsReview: true,
+    takeaways: [
+      "Around ₹10,000 of Meta ads over two weeks, then 76,000+ streams",
+      "The ads sent about 1,600 people; Spotify's algorithm did most of the rest",
+      "Spotify Radio brought 23,000+ streams, our playlist Ki Scene Aa? 10,000+",
+      "Vertical clips cut from a properly shot music video made the best ad",
+      "Ads amplify a good song: no budget rescues a weak one",
+    ],
+    related: [
+      { label: "Meta ads for music promotion", href: "/services/meta-ads" },
+      { label: "See the playlist: Ki Scene Aa?", href: "/playlists/ki-scene-aa" },
+      { label: "Find your song's hook with Hook Finder", href: "/tools/hook-finder" },
+    ],
+    seoTitle: "76K Streams for a Punjabi Song on ₹10,000 | DhunLabs",
+    seoDescription:
+      "How Kaaj's Can't Face Off passed 76,000 Spotify streams on about ₹10,000 of Meta ads, and why Spotify kept pushing it. In Hindi, English summary.",
+  },
+  {
     // Added 26 Oct 2026 from the YouTube upload; summary written from the video's chapters and on-screen notes.
     id: "g_uDuMbJLho",
     slug: "spotify-growth-plan-independent-artists",
-    title: "The Complete Spotify Growth Plan for Independent Artists",
+    title: "Stop Wasting Money on Music Promotion (Do This at Every Stage)",
     published: "2026-10-26",
     duration: "32:40",
     hook: "The 4 stages every independent artist goes through, from 0 to 50K+ monthly listeners, and what to do (and skip) at each one.",

@@ -45,7 +45,7 @@ You have two options for every change below:
 1. Open `src/content/playlists.ts`.
 2. Find the playlist and change `followers: 20955,` to the new number. **No commas inside the number**: write `22400`, not `22,400`. The site adds the commas itself.
 3. If the date changed, update `followersAsOf` near the top (e.g. `"as of Jan 2027"`).
-4. Also update the "60K+" proof stat in `src/content/stats.ts` if the total changes.
+4. Also update the "80K+" proof stat in `src/content/stats.ts` if the total changes.
 
 ### Update the "as of" dates
 Dated numbers say "as of Oct 2026". Search the `src/content/` folder for `Oct 2026` and replace each one.

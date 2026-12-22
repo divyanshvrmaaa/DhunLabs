@@ -136,7 +136,7 @@ export const receipts: Receipt[] = [
       { value: "₹1.53", label: "per tracked visit" },
       { value: "~26K", label: "playlist followers (Dec 2026)" },
     ],
-    context: "How we grew our Punjabi playlist Ki Scene Aa? with about ₹45,200 of Meta ads.",
+    context: "The first ₹45,200 or so of Meta ads on our Punjabi playlist Ki Scene Aa?, up to Oct 2026. Total spend had reached about ₹75,000 by mid-Nov 2026.",
     metricNote: META_METRIC,
     size: "large",
     tone: "meta",
